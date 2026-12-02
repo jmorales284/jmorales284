@@ -17,6 +17,7 @@ Me enfoco en **redes, administración de sistemas Linux y ciberseguridad**: mont
   - **Blue team:** hardening de Ubuntu Server con OpenSCAP y el CIS Benchmark (cumplimiento del 68 % al 87 %) y análisis estático de un Word malicioso con oletools (macros VBA, IoC, MITRE ATT&CK).
 
 ### 🌐 Redes y sistemas distribuidos
+- ⭐ **[red-empresarial](https://github.com/jmorales284/red-empresarial)** — Infraestructura completa de una empresa simulada: gateway y firewall (**OPNsense** y **Endian**) con NAT y dos LAN, **DNS BIND9 maestro con 2 esclavos** (AXFR/NOTIFY), DHCP, Apache con TLS, MySQL y PostgreSQL. Después centralicé DHCP y DNS en el firewall. Todo grabado con asciinema.
 - **[hpc](https://github.com/jmorales284/hpc)** — Clúster **MPI de 4 nodos en AWS**, OpenMP y Pthreads en C. Speedup casi lineal (3,98× con 4 nodos), con perfilado y benchmarks.
 - **[IoT-db-distribuida](https://github.com/jmorales284/IoT-db-distribuida)** — Clúster **Apache Cassandra** de 3 nodos en Google Cloud con replicación y tolerancia a fallos, más una API FastAPI.
 - **[manejo-de-sockets-en-c](https://github.com/jmorales284/manejo-de-sockets-en-c)** — Chat TCP multiusuario en C con `poll()` (Linux) y Winsock (Windows).
@@ -29,5 +30,6 @@ Me enfoco en **redes, administración de sistemas Linux y ciberseguridad**: mont
 
 ### 🧰 Herramientas
 **Seguridad:** Kali Linux · Nmap · Metasploit · Burp Suite · Hydra · John the Ripper · Wazuh · OpenSCAP / CIS Benchmarks · oletools · OWASP Top 10 · MITRE ATT&CK · ISO/IEC 27001
-**Sistemas y nube:** Linux (Ubuntu Server) · Bash · Docker · AWS (EC2, Elastic Beanstalk) · Google Cloud · redes TCP/IP
+**Redes y sistemas:** Linux (Ubuntu Server) · Netplan · systemd · UFW · BIND9 · ISC DHCP / Kea · Apache · MySQL · PostgreSQL · OPNsense · Endian · Bash · Docker · redes TCP/IP
+**Nube:** AWS (EC2, Elastic Beanstalk) · Google Cloud
 **Programación:** C · Python · JavaScript / Node.js · SQL
