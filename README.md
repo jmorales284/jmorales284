@@ -6,8 +6,13 @@ Me enfoco en **redes, administración de sistemas Linux y ciberseguridad**: mont
 
 *Systems & Computer Engineer focused on networking, Linux system administration and cybersecurity. Open to remote roles.*
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Juan%20Manuel%20Morales-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juan-manuel-morales-santacruz-43509b357)
+[![Email](https://img.shields.io/badge/Email-juan.morales3%40utp.edu.co-D14836?logo=gmail&logoColor=white)](mailto:juan.morales3@utp.edu.co)
+
 ### 🔐 Ciberseguridad
-- **[pentesting-labs](https://github.com/jmorales284/pentesting-labs)** — Informes de pentesting: Metasploitable 2 (vsftpd backdoor, SQLi, command injection, fuerza bruta, cracking) y OWASP Juice Shop (SQLi, IDOR). Cada hallazgo con evidencia, revisión de logs y mitigación.
+- **[pentesting-labs](https://github.com/jmorales284/pentesting-labs)** — Informes de pentesting con evidencia, revisión de logs y mitigación:
+  - ⭐ **[Red Team vs Blue Team con Wazuh](https://github.com/jmorales284/pentesting-labs/tree/main/03-red-team-vs-blue-team-wazuh):** ataqué un servidor Linux (fuerza bruta SSH, persistencia con llave SSH, SQLi) mientras un **SIEM Wazuh** que monté detectaba cada fase, con FIM, mapeo a MITRE ATT&CK y respuesta al incidente.
+  - **Metasploitable 2** (vsftpd backdoor, SQLi, command injection, fuerza bruta, cracking) y **OWASP Juice Shop** (SQLi, IDOR).
 
 ### 🌐 Redes y sistemas distribuidos
 - **[hpc](https://github.com/jmorales284/hpc)** — Clúster **MPI de 4 nodos en AWS**, OpenMP y Pthreads en C. Speedup casi lineal (3,98× con 4 nodos), con perfilado y benchmarks.
