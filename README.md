@@ -14,7 +14,7 @@ Me enfoco en **redes, administración de sistemas Linux y ciberseguridad**: mont
   - ⭐ **[Red Team vs Blue Team con Wazuh](https://github.com/jmorales284/pentesting-labs/tree/main/03-red-team-vs-blue-team-wazuh):** ataqué un servidor Linux (fuerza bruta SSH, persistencia con llave SSH, SQLi) mientras un **SIEM Wazuh** que monté detectaba cada fase, con FIM, mapeo a MITRE ATT&CK y respuesta al incidente.
   - **Metasploitable 2** y **OWASP Juice Shop** (SQLi, command injection, IDOR, fuerza bruta, cracking).
   - **Recon:** auditoría de red con Nmap (descubrí *nonces* predecibles en el TR-069 del router) y enumeración SMB/web.
-  - **Blue team:** análisis estático de un Word malicioso con oletools (macros VBA, IoC, MITRE ATT&CK).
+  - **Blue team:** hardening de Ubuntu Server con OpenSCAP y el CIS Benchmark (cumplimiento del 68 % al 87 %) y análisis estático de un Word malicioso con oletools (macros VBA, IoC, MITRE ATT&CK).
 
 ### 🌐 Redes y sistemas distribuidos
 - **[hpc](https://github.com/jmorales284/hpc)** — Clúster **MPI de 4 nodos en AWS**, OpenMP y Pthreads en C. Speedup casi lineal (3,98× con 4 nodos), con perfilado y benchmarks.
@@ -28,6 +28,6 @@ Me enfoco en **redes, administración de sistemas Linux y ciberseguridad**: mont
 - **[gox-compiler](https://github.com/jmorales284/gox-compiler)** — Compilador completo: lexer, parser, análisis semántico, IR y máquina de pila.
 
 ### 🧰 Herramientas
-**Seguridad:** Kali Linux · Nmap · Metasploit · Burp Suite · Hydra · John the Ripper · Wazuh · OWASP Top 10 · ISO/IEC 27001
+**Seguridad:** Kali Linux · Nmap · Metasploit · Burp Suite · Hydra · John the Ripper · Wazuh · OpenSCAP / CIS Benchmarks · oletools · OWASP Top 10 · MITRE ATT&CK · ISO/IEC 27001
 **Sistemas y nube:** Linux (Ubuntu Server) · Bash · Docker · AWS (EC2, Elastic Beanstalk) · Google Cloud · redes TCP/IP
 **Programación:** C · Python · JavaScript / Node.js · SQL
