@@ -12,7 +12,9 @@ Me enfoco en **redes, administración de sistemas Linux y ciberseguridad**: mont
 ### 🔐 Ciberseguridad
 - **[pentesting-labs](https://github.com/jmorales284/pentesting-labs)** — Informes de pentesting con evidencia, revisión de logs y mitigación:
   - ⭐ **[Red Team vs Blue Team con Wazuh](https://github.com/jmorales284/pentesting-labs/tree/main/03-red-team-vs-blue-team-wazuh):** ataqué un servidor Linux (fuerza bruta SSH, persistencia con llave SSH, SQLi) mientras un **SIEM Wazuh** que monté detectaba cada fase, con FIM, mapeo a MITRE ATT&CK y respuesta al incidente.
-  - **Metasploitable 2** (vsftpd backdoor, SQLi, command injection, fuerza bruta, cracking) y **OWASP Juice Shop** (SQLi, IDOR).
+  - **Metasploitable 2** y **OWASP Juice Shop** (SQLi, command injection, IDOR, fuerza bruta, cracking).
+  - **Recon:** auditoría de red con Nmap (descubrí *nonces* predecibles en el TR-069 del router) y enumeración SMB/web.
+  - **Blue team:** análisis estático de un Word malicioso con oletools (macros VBA, IoC, MITRE ATT&CK).
 
 ### 🌐 Redes y sistemas distribuidos
 - **[hpc](https://github.com/jmorales284/hpc)** — Clúster **MPI de 4 nodos en AWS**, OpenMP y Pthreads en C. Speedup casi lineal (3,98× con 4 nodos), con perfilado y benchmarks.
