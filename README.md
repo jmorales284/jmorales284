@@ -1,35 +1,39 @@
-## Hola, soy Juan Manuel Morales 👋
+🌐 **English** · [Español](README.es.md)
 
-Ingeniero de Sistemas y Computación (Universidad Tecnológica de Pereira, 2026) · Pasto, Colombia 🇨🇴
+## Hi, I'm Juan Manuel Morales 👋
 
-Me enfoco en **redes, administración de sistemas Linux y ciberseguridad**: monto laboratorios para atacar y defender sistemas, despliego clústeres en la nube y escribo software de red a bajo nivel.
+Systems & Computer Engineer — Universidad Tecnológica de Pereira (Dec 2026) · Colombia 🇨🇴 (UTC-5)
 
-*Systems & Computer Engineer focused on networking, Linux system administration and cybersecurity. Open to remote roles.*
+I focus on **networking, Linux system administration and cybersecurity**: I build labs to attack and defend systems, deploy clusters in the cloud and write low-level network software. **Open to remote roles** in network support, junior sysadmin and SOC / entry-level security.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Juan%20Manuel%20Morales-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juan-manuel-morales-santacruz-43509b357)
 [![Email](https://img.shields.io/badge/Email-juan.morales3%40utp.edu.co-D14836?logo=gmail&logoColor=white)](mailto:juan.morales3@utp.edu.co)
 
-### 🔐 Ciberseguridad
-- **[pentesting-labs](https://github.com/jmorales284/pentesting-labs)** — Informes de pentesting con evidencia, revisión de logs y mitigación:
-  - ⭐ **[Red Team vs Blue Team con Wazuh](https://github.com/jmorales284/pentesting-labs/tree/main/03-red-team-vs-blue-team-wazuh):** ataqué un servidor Linux (fuerza bruta SSH, persistencia con llave SSH, SQLi) mientras un **SIEM Wazuh** que monté detectaba cada fase, con FIM, mapeo a MITRE ATT&CK y respuesta al incidente.
-  - **Metasploitable 2** y **OWASP Juice Shop** (SQLi, command injection, IDOR, fuerza bruta, cracking).
-  - **Recon:** auditoría de red con Nmap (descubrí *nonces* predecibles en el TR-069 del router) y enumeración SMB/web.
-  - **Blue team:** hardening de Ubuntu Server con OpenSCAP y el CIS Benchmark (cumplimiento del 68 % al 87 %) y análisis estático de un Word malicioso con oletools (macros VBA, IoC, MITRE ATT&CK).
+### 🌐 Networking & infrastructure
+- ⭐ **[red-empresarial](https://github.com/jmorales284/red-empresarial)** — Full network infrastructure for a simulated company: gateway/firewall (**OPNsense** and **Endian**) with NAT and two LANs, **BIND9 primary DNS with 2 secondaries** (AXFR/NOTIFY), DHCP, Apache with TLS, MySQL and PostgreSQL — later consolidated DHCP and DNS on the firewall. Every build is recorded with asciinema.
+- **[hpc](https://github.com/jmorales284/hpc)** — **4-node MPI cluster on AWS**, plus OpenMP and Pthreads in C. Near-linear speedup (3.98× on 4 nodes), with profiling and benchmarks.
+- **[IoT-db-distribuida](https://github.com/jmorales284/IoT-db-distribuida)** — 3-node **Apache Cassandra** cluster on Google Cloud with replication and fault tolerance, behind a FastAPI service.
+- **[manejo-de-sockets-en-c](https://github.com/jmorales284/manejo-de-sockets-en-c)** — Multi-user TCP chat in C: Linux server with `poll()` and Windows client with Winsock.
+- **[minichat-distribuido](https://github.com/jmorales284/minichat-distribuido)** — Room-based chat over **gRPC** with bidirectional streaming.
+- **[cliente-servidor](https://github.com/jmorales284/cliente-servidor)** — *Parameter server* over TCP sockets for distributed neural-network training.
 
-### 🌐 Redes y sistemas distribuidos
-- ⭐ **[red-empresarial](https://github.com/jmorales284/red-empresarial)** — Infraestructura completa de una empresa simulada: gateway y firewall (**OPNsense** y **Endian**) con NAT y dos LAN, **DNS BIND9 maestro con 2 esclavos** (AXFR/NOTIFY), DHCP, Apache con TLS, MySQL y PostgreSQL. Después centralicé DHCP y DNS en el firewall. Todo grabado con asciinema.
-- **[hpc](https://github.com/jmorales284/hpc)** — Clúster **MPI de 4 nodos en AWS**, OpenMP y Pthreads en C. Speedup casi lineal (3,98× con 4 nodos), con perfilado y benchmarks.
-- **[IoT-db-distribuida](https://github.com/jmorales284/IoT-db-distribuida)** — Clúster **Apache Cassandra** de 3 nodos en Google Cloud con replicación y tolerancia a fallos, más una API FastAPI.
-- **[manejo-de-sockets-en-c](https://github.com/jmorales284/manejo-de-sockets-en-c)** — Chat TCP multiusuario en C con `poll()` (Linux) y Winsock (Windows).
-- **[minichat-distribuido](https://github.com/jmorales284/minichat-distribuido)** — Chat con **gRPC** y streaming bidireccional.
-- **[cliente-servidor](https://github.com/jmorales284/cliente-servidor)** — *Parameter Server* sobre sockets TCP para entrenamiento distribuido de redes neuronales.
+### 🔐 Cybersecurity
+- **[pentesting-labs](https://github.com/jmorales284/pentesting-labs)** — Technical reports with evidence, log review and remediation:
+  - ⭐ **[Red Team vs Blue Team with Wazuh](https://github.com/jmorales284/pentesting-labs/tree/main/03-red-team-vs-blue-team-wazuh):** I attacked a Linux server (SSH brute force, SSH-key persistence, SQLi) while a **Wazuh SIEM** I deployed detected each phase — FIM, MITRE ATT&CK mapping and incident response.
+  - **Metasploitable 2** and **OWASP Juice Shop** (SQLi, command injection, IDOR, brute force, password cracking).
+  - **Recon:** network audit with Nmap (found predictable nonces in the router's TR-069 agent) and SMB/web enumeration.
+  - **Blue team:** Ubuntu Server hardening with OpenSCAP and the CIS Benchmark (compliance from 68% to 87%) and static analysis of a malicious Word document with oletools (VBA macros, IoCs, MITRE ATT&CK).
 
-### 🛠️ Desarrollo
-- **[guarderia-backend](https://github.com/jmorales284/guarderia-backend)** / **[frontend](https://github.com/jmorales284/guarderia-frontend)** — Sistema web con **RBAC**, JWT, Helmet y rate limiting (Node.js, MySQL, React, Docker).
-- **[gox-compiler](https://github.com/jmorales284/gox-compiler)** — Compilador completo: lexer, parser, análisis semántico, IR y máquina de pila.
+### 🛠️ Software development
+- **[guarderia-backend](https://github.com/jmorales284/guarderia-backend)** / **[frontend](https://github.com/jmorales284/guarderia-frontend)** — Web system with **RBAC**, JWT, Helmet and rate limiting (Node.js, MySQL, React, Docker).
+- **[gox-compiler](https://github.com/jmorales284/gox-compiler)** — Complete compiler: lexer, parser, semantic analysis, IR and stack machine.
 
-### 🧰 Herramientas
-**Seguridad:** Kali Linux · Nmap · Metasploit · Burp Suite · Hydra · John the Ripper · Wazuh · OpenSCAP / CIS Benchmarks · oletools · OWASP Top 10 · MITRE ATT&CK · ISO/IEC 27001
-**Redes y sistemas:** Linux (Ubuntu Server) · Netplan · systemd · UFW · BIND9 · ISC DHCP / Kea · Apache · MySQL · PostgreSQL · OPNsense · Endian · Bash · Docker · redes TCP/IP
-**Nube:** AWS (EC2, Elastic Beanstalk) · Google Cloud
-**Programación:** C · Python · JavaScript / Node.js · SQL
+### 🧰 Tools
+**Security:** Kali Linux · Nmap · Metasploit · Burp Suite · Hydra · John the Ripper · Wazuh · OpenSCAP / CIS Benchmarks · oletools · OWASP Top 10 · MITRE ATT&CK · ISO/IEC 27001  
+**Networking & systems:** Linux (Ubuntu Server) · Netplan · systemd · UFW · BIND9 · ISC DHCP / Kea · Apache · MySQL · PostgreSQL · OPNsense · Endian · Bash · Docker · TCP/IP  
+**Cloud:** AWS (EC2, Elastic Beanstalk) · Google Cloud  
+**Programming:** C · Python · JavaScript / Node.js · SQL
+
+**Languages:** Spanish (native) · English (conversational)
+
+> Most project documentation is written in Spanish; the main READMEs of **red-empresarial** and **pentesting-labs** are also available in English.
